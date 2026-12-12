@@ -283,7 +283,7 @@ export const BrandStudioSection: React.FC<BrandStudioSectionProps> = ({
                   </p>
                   <div className="overflow-hidden rounded-xl border border-white/10 bg-black">
                     <img
-                      src="/assets/aistudio/Nutmeg_Aerial_Media_Dark_Background_e9bf8a2b.jpg"
+                      src={`${import.meta.env.BASE_URL}assets/aistudio/Nutmeg_Aerial_Media_Dark_Background_e9bf8a2b.jpg`}
                       alt="Original Nutmeg Aerial Media purchased logo"
                       className="w-full h-auto object-contain"
                     />
@@ -883,14 +883,14 @@ export const BrandStudioSection: React.FC<BrandStudioSectionProps> = ({
                   <div className="grid gap-4 sm:grid-cols-2">
                     <div className="overflow-hidden rounded-lg border border-white/10 bg-black">
                       <img
-                        src="/assets/aistudio/card_option_2_cae0ec02.png"
+                        src={`${import.meta.env.BASE_URL}assets/aistudio/card_option_2_cae0ec02.png`}
                         alt="Original card draft option 2"
                         className="w-full h-auto"
                       />
                     </div>
                     <div className="overflow-hidden rounded-lg border border-white/10 bg-black">
                       <img
-                        src="/assets/aistudio/CArd_option_c841f653.png"
+                        src={`${import.meta.env.BASE_URL}assets/aistudio/CArd_option_c841f653.png`}
                         alt="Original card draft option 1"
                         className="w-full h-auto"
                       />

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-export const HEADER_LOGO_SRC = '/assets/aistudio/Nutmeg_Aerial_Media_Dark_Background_e9bf8a2b.jpg';
+export const HEADER_LOGO_SRC = `${import.meta.env.BASE_URL}assets/aistudio/Nutmeg_Aerial_Media_Dark_Background_e9bf8a2b.jpg`;
 
 let cachedTransparentUrl: string | null = null;
 let cachedPromise: Promise<string> | null = null;

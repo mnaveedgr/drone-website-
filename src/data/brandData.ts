@@ -1,3 +1,8 @@
+import heroAerialImg from '../assets/images/hero_aerial_estate_1797063927400.jpg';
+import portfolioRealEstateImg from '../assets/images/portfolio_real_estate_1797063927294.jpg';
+import portfolioGolfResortImg from '../assets/images/portfolio_golf_resort_1797063928125.jpg';
+import portfolioConstructionImg from '../assets/images/portfolio_construction_site_1797063927469.jpg';
+
 export interface ServiceItem {
   number: string;
   title: string;
@@ -44,7 +49,7 @@ export const BRAND_INFO = {
 } as const;
 
 export const HERO_MEDIA = {
-  imageUrl: '/src/assets/images/hero_aerial_estate_1797063927400.jpg',
+  imageUrl: heroAerialImg,
   alt: 'Golden hour aerial drone view over a coastal New England residential estate and shoreline',
 };
 
@@ -103,7 +108,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     location: 'Madison, CT',
     category: 'real-estate',
     categoryLabel: 'Residential Real Estate',
-    imageUrl: '/src/assets/images/hero_aerial_estate_1797063927400.jpg',
+    imageUrl: heroAerialImg,
     altitude: '185 ft AGL',
     resolution: '48 MP RAW · 4K/60',
     cameraSpec: '24mm f/2.8 · Golden Hour',
@@ -116,7 +121,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     location: 'Washington, CT',
     category: 'real-estate',
     categoryLabel: 'Private Homes & Estates',
-    imageUrl: '/src/assets/images/portfolio_real_estate_1797063927294.jpg',
+    imageUrl: portfolioRealEstateImg,
     altitude: '140 ft AGL',
     resolution: '48 MP HDR · 4K/60',
     cameraSpec: '24mm f/2.8 · 1/400s',
@@ -129,7 +134,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     location: 'Farmington Valley, CT',
     category: 'resorts',
     categoryLabel: 'Golf Courses & Resorts',
-    imageUrl: '/src/assets/images/portfolio_golf_resort_1797063928125.jpg',
+    imageUrl: portfolioGolfResortImg,
     altitude: '220 ft AGL',
     resolution: '48 MP · 4K/60 Flyover',
     cameraSpec: '24mm f/4.0 · Morning Light',
@@ -142,7 +147,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     location: 'Hartford County, CT',
     category: 'inspections',
     categoryLabel: 'Construction & Inspections',
-    imageUrl: '/src/assets/images/portfolio_construction_site_1797063927469.jpg',
+    imageUrl: portfolioConstructionImg,
     altitude: '260 ft AGL',
     resolution: '48 MP Orthographic',
     cameraSpec: '24mm f/5.6 · 1/1000s',
